@@ -1,0 +1,96 @@
+
+
+@media (max-width: 900px) {
+    .datenschutz-div a {
+        overflow-wrap: anywhere;
+    }
+}
+
+
+@media (max-width: 750px) { 
+    .datenschutz-div {
+        width: 100%;
+        padding: 0;
+    }
+
+    .datenschutz-div p {
+        padding: 0 140px 0 140px;
+    }
+    .datenschutz-div ul {
+        padding: 0 140px 0 140px;
+    }
+    .datenschutz-div h1 {
+        padding: 0 140px 0 140px;
+    }
+    .datenschutz-div h2 {
+        padding: 0 140px 0 140px;
+    }
+    .datenschutz-div h3 {
+        padding: 0 140px 0 140px;
+    }
+    .datenschutz-div h4 {
+        padding: 0 140px 0 140px;
+    }
+    
+    
+}
+
+@media (max-width: 650px) { 
+    /* .datenschutz-div {
+        text-align: center;
+    } */
+
+    .datenschutz-div p {
+        padding: 0 80px 0 80px;
+    }
+    .datenschutz-div ul {
+        padding: 0 80px 0 80px;
+    }
+    .datenschutz-div h1 {
+        padding: 0 80px 0 80px;
+    }
+    .datenschutz-div h2 {
+        padding: 0 80px 0 80px;
+    }
+    .datenschutz-div h3 {
+        padding: 0 80px 0 80px;
+    }
+    .datenschutz-div h4 {
+        padding: 0 80px 0 80px;
+    }
+    
+}
+
+@media (max-width: 500px) { 
+    /* .datenschutz-div {
+        text-align: center;
+    } */
+
+    .datenschutz-div p {
+        padding: 0 60px 0 60px;
+    }
+    .datenschutz-div ul {
+        padding: 0 60px 0 60px;
+    }
+    .datenschutz-div h1 {
+        padding: 0 60px 0 60px;
+        font-size: 24px;
+    }
+    .datenschutz-div h2 {
+        padding: 0 60px 0 60px;
+        font-size: 20px;
+    }
+    .datenschutz-div h3 {
+        padding: 0 60px 0 60px;
+    }
+    .datenschutz-div h4 {
+        padding: 0 60px 0 60px;
+    }
+    
+}
+
+@media (max-width: 335px) {
+    .datenschutz-div h1 {
+        font-size: 22px;
+    }
+}

@@ -1,0 +1,53 @@
+
+
+
+@media(max-width: 1024px){
+    .quiz-div{
+        align-items: center;
+    }
+    .quiz-div p {
+        text-align: center;
+    }
+    .mail-submit-under {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .mail-submit-under p {
+        text-align: center;
+    }
+
+}
+
+@media(max-width: 480px){
+    .contact-sec{
+        padding: 48px;
+    }
+    .formular-feld{
+        gap: 18px;
+    }
+    .formular-label {
+        width: 50vw;
+    }
+    .btn-form {
+        padding: 12px 32px;
+        width: 100%; 
+        font-size: 16px;
+    }
+    input::placeholder{
+        text-align: center;
+    }
+    textarea::placeholder{
+        text-align: center;
+    }
+    .mail-submit{
+        padding: 48px;
+        font-size: 16px;
+    }
+    .answer{
+        font-size: 16px;
+        padding: 12px 32px;
+    }
+        
+
+}

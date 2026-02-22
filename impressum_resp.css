@@ -1,0 +1,74 @@
+
+
+.impressum-sec {
+    color: #403b3b;
+    font-size: 16px;
+    hyphens: auto; 
+    margin-bottom: 80px;
+}
+
+
+ @media (max-width: 950px) {
+
+    .impressum-sec {
+    padding: 0 140px 0 140px;
+ }
+}
+
+@media (max-width: 650px) { 
+
+    .impressum-sec {
+        padding: 0 120px 0 120px;
+    }
+    .impressum-sec h2 {
+        margin-block-end: 8px;
+    }
+}
+
+@media (max-width: 550px) { 
+
+    .impressum-sec {
+        padding: 0 90px 0 90px;
+
+    }
+}
+
+@media (max-width: 450px) { 
+
+    .impressum-sec {
+        padding: 0 80px 0 80px;
+
+    }
+} 
+
+@media (max-width: 412px) { 
+
+    .impressum-sec {
+        padding: 0 60px 0 60px;
+
+    }
+} 
+
+@media (max-width: 373px) { 
+
+    .impressum-sec {
+        padding: 0 50px 0 50px;
+
+    }
+} 
+
+@media (max-width: 352px) { 
+
+    .impressum-sec {
+        padding: 0 40px 0 40px;
+
+    }
+} 
+
+@media (max-width: 333px) { 
+
+    .impressum-sec {
+        padding: 0 30px 0 30px;
+
+    }
+} 

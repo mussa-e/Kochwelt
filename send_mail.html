@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Send Mail</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="kontakt_sendmail.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="fonts.css">
+    
+    <link rel="icon" type="image/png" href="./img/logo_small.png">
+
+    
+    <script src="quiz.js"></script>
+    <script src="togglemenu.js"></script>
+
+</head>
+
+<body>
+
+    <nav id="header">
+        <div class="navbar">
+            <a href="index.html"><img class="logo-header" src="img/logo.png" alt="Kochwelt Logo"></a>
+
+        <div class="menu">
+            <a href="index.html">Start</a>
+            <a href="rezeptdestages.html">Rezept des Tages</a>
+            <a href="kontakt.html">Kontakt</a>
+            <a href="impressum.html">Impressum</a>
+        </div>
+
+        <button onclick="toggleMenu()" class="menu-btn">
+            <div class="menu-line-1"></div>
+            <div class="menu-line-2"></div>
+            <div class="menu-line-3"></div>
+        </button>
+
+
+        </div>
+    </nav>
+
+
+
+    <div id="resp-menu-toggle" class="resp-menu" style="display: none;">
+        <a href="rezeptdestages.html">Rezept des Tages</a>
+        <a href="kontakt.html">Kontakt</a>
+        <a href="impressum.html">Impressum</a>
+    </div>
+
+
+
+
+
+
+
+
+    
+        <div class="mail-submit">
+
+            <div class="mail-submit-under">
+            <p>Ihre Anfrage wurde erfolgreich versendet!<br>
+                Während wir antworten, testen Sie Ihr Küchenwissen!</p>
+
+                <button class="btn-zum-quiz" onclick="showQuiz()">Zum Quiz</button>
+            
+        
+            <div class="quiz-div">
+                <h3>Küchen-Quiz</h3>
+                <p id="question"></p>
+                <button class="answer" onclick="checkAnswer(0)">Antwort 1</button>
+                <button class="answer" onclick="checkAnswer(1)">Antwort 2</button>
+                <button class="answer" onclick="checkAnswer(2)">Antwort 3</button>
+                <p id="result"></p>
+            </div>
+        
+        </div>
+        </div>
+
+        
+    
+        
+   
+
+        <footer>
+
+            <div class="footer-main">
+                <div class="footer-left">
+                    <a href="#header"><img class="logo-footer" src="img/logo.png" alt="Kochwelt Logo"></a>
+                </div>
+
+
+            <div class="footer-right">
+
+                <div class="footer-icons">
+                    <a href="https://www.twitter.com/" target="_blank" title="X"> <img src="./img/twitter_white.png" alt="twitter-logo"></a>
+                    <a href="https://www.instagram.com/" target="_blank" title="Instagramm"> <img src="./img/instagram_white.png" alt="instagram-logo"></a>
+                    <a href="https://www.facebook.com/" target="_blank" title="Facebook"> <img src="./img/facebook_white.png" alt="facebook-logo"></a>
+                </div>
+
+                <div class="footer-contact">
+                    <a href="impressum.html">Impressum</a>
+                    <a href="datenschutz.html">Datenschutz</a>
+                    <a href="kontakt.html">Kontakt</a>
+                </div>
+
+            </div>
+        </div>
+
+        </footer>
+            
+    </body>
+    </html>
